@@ -1,0 +1,8 @@
+[2J[m[2;1H> my-fit-backend@1.0.0 dev C:\my-fit\my-fit\apps\backend
+> nodemon --exec tsx src/index.ts[5;1H]0;C:\WINDOWS\system32\cmd.exe[?25h[33m[nodemon] 3.1.10
+[m[33m[nodemon] to restart at any time, enter `rs`
+[nodemon] watching path(s): *.*[m[13X[33m
+[nodemon] watching extensions: ts,json[m      [32m
+[nodemon] starting `tsx src/index.ts`[m       
+[dotenv@17.2.3] injecting env (2) from .env -- tip: 🗂️ backup and recover secrets: https://dotenvx.com/ops
+Server started on port 3000
